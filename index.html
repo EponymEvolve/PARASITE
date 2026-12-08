@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#070e12"><title>PARASITE</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<header><h1>PARASITE</h1><button id="restart">Nouvelle partie</button></header>
+<section class="scores" aria-label="Intégrité des noyaux"><span id="cyan"></span><span id="amber"></span></section>
+<div class="field"><canvas id="board" width="600" height="680" aria-label="Arène. Les cases peuvent aussi être sélectionnées avec les flèches et Entrée." tabindex="0"></canvas><div id="phase"></div></div>
+<p id="event" aria-live="polite"></p>
+<section id="controls">
+<div class="row"><label for="role">Fonction</label><select id="role"><option value="">Aucune</option><option>propagation</option><option>pulsation</option><option>défense</option><option>inspection</option></select></div>
+<div class="row"><label for="gene">Réflexe</label><select id="gene"><option value="">Aucun</option><option>ancrage</option><option>dérivation</option><option>parasite</option></select></div>
+<div id="selection"></div>
+<div class="buttons"><button id="reset">Effacer</button><button id="lock">Verrouiller</button></div>
+</section>
+<button id="replay" disabled>Revoir la collision</button> <button id="demo">Voir un duel au centre</button>
+<details><summary>Comment jouer</summary><p>Touche une cellule cyan, puis une case voisine pour pousser. Touche ensuite une case voisine de la future cellule pour lui donner une direction de collision. Tu peux aussi équiper une cellule existante. Touche directement une cellule ambre et choisis Inspection pour lire son réflexe.</p><p>Le puits augmente la poussée. L’amplificateur renforce une pulsation qui le traverse. Une pulsation touche le noyau par les filaments ennemis. Pendant la collision, regarde où les flux se rencontrent.</p></details>
+</main><script type="module" src="./main.js"></script></body></html>
